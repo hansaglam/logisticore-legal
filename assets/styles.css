@@ -300,28 +300,6 @@ button:focus-visible {
   }
 }
 
-.cta-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  padding: 12px 20px;
-  border-radius: 12px;
-  background: linear-gradient(180deg, #369cff, #2388ff);
-  color: #fff;
-  font-weight: 700;
-  font-size: 1rem;
-  border: 1px solid rgba(35, 136, 255, 0.55);
-  text-decoration: none;
-  margin: 12px 0 4px;
-}
-
-.cta-button:hover,
-.cta-button:focus-visible {
-  text-decoration: none;
-  filter: brightness(1.05);
-}
-
 .hero-intro {
   margin: 0 0 16px;
   color: var(--text-muted);
@@ -329,6 +307,84 @@ button:focus-visible {
 
 .hero-intro strong {
   color: var(--text);
+}
+
+.contact-card {
+  margin: 20px 0;
+  padding: 20px 18px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(35, 136, 255, 0.4);
+  background: rgba(16, 45, 85, 0.35);
+}
+
+.contact-card h2 {
+  margin-top: 0;
+}
+
+.contact-label {
+  margin: 0 0 4px;
+  color: var(--amber);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.contact-value {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.contact-value a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.contact-note {
+  margin: 16px 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.request-info-grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.safe-info,
+.warning-info {
+  margin: 16px 0;
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.safe-info {
+  background: rgba(18, 214, 107, 0.06);
+  border-color: rgba(18, 214, 107, 0.28);
+}
+
+.warning-info {
+  background: rgba(255, 170, 0, 0.08);
+  border-color: rgba(255, 170, 0, 0.3);
+}
+
+.safe-info h2,
+.warning-info h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.safe-info ul,
+.warning-info ul {
+  margin-bottom: 0;
 }
 
 @media (prefers-reduced-motion: reduce) {
